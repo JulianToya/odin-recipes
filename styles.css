@@ -1,0 +1,11 @@
+body {
+    background-color: #eee;
+    font-family: sans-serif;
+}
+
+.card {
+    width: 800px;
+    background-color: #ffff;
+    margin: 16px auto;
+    padding: 10px;
+}
