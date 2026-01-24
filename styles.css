@@ -38,3 +38,9 @@ body {
     padding-top: 16px;
     padding-bottom: 16px;
 }
+
+.home-link {
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
